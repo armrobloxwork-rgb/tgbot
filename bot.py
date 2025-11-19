@@ -382,10 +382,3 @@ async def main():
 
 if __name__ == "__main__":
     asyncio.run(main())
-echo "# tgbot" >> README.md
-git init
-git add README.md
-git commit -m "first commit"
-git branch -M main
-git remote add origin https://github.com/armrobloxwork-rgb/tgbot.git
-git push -u origin main
